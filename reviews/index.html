@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Telugu Movie Reviews</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>🎬 Telugu Movie Reviews</h1>
+    <p>Pick a movie & dive into the review</p>
+    <input type="text" id="searchBar" placeholder="🔍 Search for a movie...">
+  </header>
+
+  <main>
+    <div class="movie-grid" id="movieGrid">
+      <a href="movie1.html" class="movie-card" data-title="RRR">
+        <img src="rrrimage.png" alt="RRR">
+        <h3>RRR</h3>
+      </a>
+      <a href="movie2.html" class="movie-card" data-title="Pushpa">
+        <img src="ala.png" alt="Pushpa">
+        <h3>Pushpa: The Rise</h3>
+      </a>
+      <a href="movie3.html" class="movie-card" data-title="Baahubali The Beginning">
+        <img src="bahu1.png" alt="Baahubali 1">
+        <h3>Baahubali: The Beginning</h3>
+      </a>
+      <a href="movie4.html" class="movie-card" data-title="Baahubali The Conclusion">
+        <img src="bahu2.png" alt="Baahubali 2">
+        <h3>Baahubali: The Conclusion</h3>
+      </a>
+      <a href="movie5.html" class="movie-card" data-title="Arjun Reddy">
+        <img src="arjun.png" alt="Arjun Reddy">
+        <h3>Arjun Reddy</h3>
+      </a>
+      <a href="movie6.html" class="movie-card" data-title="Ala Vaikunthapurramuloo">
+        <img src="pushpa.png" alt="Ala">
+        <h3>Ala Vaikunthapurramuloo</h3>
+      </a>
+      <a href="movie7.html" class="movie-card" data-title="Magadheera">
+        <img src="maga.png" alt="Magadheera">
+        <h3>Magadheera</h3>
+      </a>
+      <a href="movie8.html" class="movie-card" data-title="Janatha Garage">
+        <img src="jana.png" alt="Janatha">
+        <h3>Janatha Garage</h3>
+      </a>
+      <a href="movie9.html" class="movie-card" data-title="Eega">
+        <img src="eega.png" alt="Eega">
+        <h3>Eega</h3>
+      </a>
+      <a href="movie10.html" class="movie-card" data-title="Srimanthudu">
+        <img src="sri.png" alt="Srimanthudu">
+        <h3>Srimanthudu</h3>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Telugu Movie Reviews | Designed with ❤️</p>
+  </footer>
+
+  <!-- Search Script -->
+  <script>
+    const searchBar = document.getElementById("searchBar");
+    const movieCards = document.querySelectorAll(".movie-card");
+
+    searchBar.addEventListener("keyup", () => {
+      const query = searchBar.value.toLowerCase();
+      movieCards.forEach(card => {
+        const title = card.getAttribute("data-title").toLowerCase();
+        card.style.display = title.includes(query) ? "block" : "none";
+      });
+    });
+  </script>
+</body>
+</html>
